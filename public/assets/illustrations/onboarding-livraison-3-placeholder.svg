@@ -1,0 +1,21 @@
+﻿<svg xmlns='http://www.w3.org/2000/svg' width='1080' height='1920' viewBox='0 0 1080 1920'>
+  <defs>
+    <linearGradient id='bg' x1='0' y1='0' x2='0.4' y2='1'>
+      <stop offset='0%' stop-color='#1F8F6A'/>
+      <stop offset='100%' stop-color='#0F5A43'/>
+    </linearGradient>
+    <radialGradient id='glow' cx='70%' cy='25%' r='45%'>
+      <stop offset='0%' stop-color='rgba(255,255,255,0.35)'/>
+      <stop offset='100%' stop-color='rgba(255,255,255,0)'/>
+    </radialGradient>
+  </defs>
+  <rect width='1080' height='1920' fill='url(#bg)'/>
+  <rect width='1080' height='1920' fill='url(#glow)'/>
+  <circle cx='830' cy='420' r='260' fill='rgba(255,255,255,0.08)'/>
+  <circle cx='220' cy='1500' r='320' fill='rgba(0,0,0,0.10)'/>
+  <rect x='120' y='620' width='840' height='760' rx='48' fill='rgba(255,255,255,0.10)' stroke='rgba(255,255,255,0.18)'/>
+  <text x='540' y='980' font-size='120' text-anchor='middle'>📍</text>
+  <text x='540' y='1120' font-size='54' font-family='Arial,sans-serif' fill='white' text-anchor='middle'>Suivez et recevez facilement</text>
+  <text x='540' y='1190' font-size='34' font-family='Arial,sans-serif' fill='rgba(255,255,255,0.88)' text-anchor='middle'>Rapide, fiable et pratique</text>
+  <text x='540' y='1760' font-size='28' font-family='Arial,sans-serif' fill='rgba(255,255,255,0.72)' text-anchor='middle'>Image de présentation (placeholder)</text>
+</svg>

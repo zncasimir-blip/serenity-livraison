@@ -15,3 +15,5 @@ export const supabase = url && anonKey
   : null;
 
 export const isSupabaseConfigured = Boolean(supabase);
+
+export const hasSupabase = isSupabaseConfigured;
